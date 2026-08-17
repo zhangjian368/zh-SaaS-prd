@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文版B端PRD"
+  short_description: "输出适合评审会使用的中文版图文型B端需求PRD文档。"
+  default_prompt: "使用 $zh-b-prd 输出一份中文版图文型B端PRD，包含页面改动、业务规则和必要图示。"
